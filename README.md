@@ -1,4 +1,4 @@
-# Machine Learning Fraud Detection Engine (SROMIP)
+# Machine Learning Fraud Detection Engine
 
 ## Project Overview
 
